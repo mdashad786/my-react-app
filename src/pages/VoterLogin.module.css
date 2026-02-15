@@ -1,0 +1,23 @@
+.container {
+  height: 100vh;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.btn {
+  background: #f59e0b;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}

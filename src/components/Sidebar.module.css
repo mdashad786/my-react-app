@@ -1,0 +1,35 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  padding: 30px 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #f97316;
+  margin-bottom: 40px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px 0;
+  cursor: pointer;
+  color: #444;
+  transition: 0.3s;
+}
+
+li:hover {
+  color: #f97316;
+}
+
+.logout {
+  color: red;
+  margin-top: 40px;
+}
